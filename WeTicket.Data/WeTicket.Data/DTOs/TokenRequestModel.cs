@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace Movie.Data.DTOs
+namespace WeTicket.Data.DTOs
 {
     public class TokenRequestModel
     {

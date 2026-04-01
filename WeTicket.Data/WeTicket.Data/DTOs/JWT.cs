@@ -1,4 +1,4 @@
-﻿namespace Movie.Data.DTOs
+﻿namespace WeTicket.Data.DTOs
 {
     public class JWT
     {

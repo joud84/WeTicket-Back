@@ -1,6 +1,6 @@
 ﻿using Microsoft.EntityFrameworkCore;
 
-namespace Movie.Data.DTOs
+namespace WeTicket.Data.DTOs
 {
     [Owned]
     public class RefreshToken

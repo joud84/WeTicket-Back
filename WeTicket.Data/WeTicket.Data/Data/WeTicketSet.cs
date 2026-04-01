@@ -1,10 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using Microsoft.EntityFrameworkCore;
 
-namespace WeTicket.Data.Data
+namespace WeTicket.Data.Data;
+public partial class AppDbContext
 {
-    internal class WeTicketSet
-    {
-    }
+    //public DbSet<Genre> Genres { get; set; }
+    //public DbSet<Moviee> Movies { get; set; }
 }
